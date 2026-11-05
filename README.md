@@ -15,3 +15,5 @@ https://github.com/yayaxcharles/qiuqiu-taskbar/releases/latest/download/qiuqiu-t
 壓縮檔裡的「讀我.txt」有完整的玩法說明。
 
 更多球球的遊戲、貼圖和四格漫畫：https://qiuqiu-universe.pages.dev
+
+作者：© 2026 葉彥呈 Charles Y.C. Yeh ｜ yayaxyayax@gmail.com
